@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShieldCore — Кибербезопасность для бизнеса</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- CANVAS BACKGROUND -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- NAV -->
+  <nav class="nav" id="navbar">
+    <div class="nav__logo">
+      <span class="nav__logo-icon">◈</span>
+      <span>ShieldCore</span>
+    </div>
+    <ul class="nav__links">
+      <li><a href="#services">Услуги</a></li>
+      <li><a href="#stats">Результаты</a></li>
+      <li><a href="#threats">Угрозы</a></li>
+      <li><a href="#pricing">Тарифы</a></li>
+    </ul>
+    <a href="#contact" class="btn btn--nav">Защитить бизнес</a>
+    <button class="nav__burger" id="burger" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobile-menu">
+    <ul>
+      <li><a href="#services">Услуги</a></li>
+      <li><a href="#stats">Результаты</a></li>
+      <li><a href="#threats">Угрозы</a></li>
+      <li><a href="#pricing">Тарифы</a></li>
+      <li><a href="#contact" class="btn btn--glow">Связаться</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__badge">
+      <span class="pulse-dot"></span>
+      Мониторинг угроз · 24/7
+    </div>
+    <h1 class="hero__title">
+      Ваш бизнес под<br />
+      <span class="hero__title-accent">надёжной защитой</span>
+    </h1>
+    <p class="hero__sub">
+      Комплексная кибербезопасность для компаний любого масштаба.<br />
+      Мы нейтрализуем угрозы до того, как они нанесут урон.
+    </p>
+    <div class="hero__actions">
+      <a href="#contact" class="btn btn--glow">Получить аудит бесплатно</a>
+      <a href="#services" class="btn btn--ghost">Узнать больше →</a>
+    </div>
+    <div class="hero__terminal" id="terminal">
+      <div class="terminal__bar">
+        <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+        <span class="terminal__title">shieldcore — threat-monitor</span>
+      </div>
+      <div class="terminal__body" id="terminal-body"></div>
+    </div>
+  </section>
+
+  <!-- LOGOS -->
+  <section class="logos">
+    <p class="logos__label">Доверяют компании</p>
+    <div class="logos__track">
+      <div class="logos__inner">
+        <span>Сбербанк</span><span>Лукойл</span><span>Яндекс</span><span>VK</span>
+        <span>МТС</span><span>Ростелеком</span><span>Газпром</span><span>Тинькофф</span>
+        <span>Сбербанк</span><span>Лукойл</span><span>Яндекс</span><span>VK</span>
+        <span>МТС</span><span>Ростелеком</span><span>Газпром</span><span>Тинькофф</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats" id="stats">
+    <div class="stats__grid">
+      <div class="stat-card" data-val="99.9" data-suffix="%">
+        <div class="stat-card__num"><span class="counter">0</span>%</div>
+        <div class="stat-card__label">Uptime системы мониторинга</div>
+      </div>
+      <div class="stat-card" data-val="3" data-suffix=" мин">
+        <div class="stat-card__num"><span class="counter">0</span> мин</div>
+        <div class="stat-card__label">Среднее время реагирования</div>
+      </div>
+      <div class="stat-card" data-val="1200" data-suffix="+">
+        <div class="stat-card__num"><span class="counter">0</span>+</div>
+        <div class="stat-card__label">Защищённых компаний</div>
+      </div>
+      <div class="stat-card" data-val="0" data-suffix=" утечек">
+        <div class="stat-card__num"><span class="counter">0</span> утечек</div>
+        <div class="stat-card__label">У клиентов за 5 лет</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="section-header">
+      <span class="eyebrow">// что мы делаем</span>
+      <h2>Полный спектр<br /><em>киберзащиты</em></h2>
+      <p>От аудита до круглосуточного мониторинга — мы закрываем все уязвимости вашей инфраструктуры.</p>
+    </div>
+    <div class="services__grid">
+      <div class="service-card" data-delay="0">
+        <div class="service-card__icon">🛡</div>
+        <h3>Пентест & Аудит</h3>
+        <p>Симулируем реальные атаки хакеров, выявляем слабые места до того, как их найдут злоумышленники.</p>
+        <span class="service-card__tag">Red Team</span>
+      </div>
+      <div class="service-card" data-delay="100">
+        <div class="service-card__icon">👁</div>
+        <h3>SOC 24/7</h3>
+        <p>Центр оперативного реагирования работает круглосуточно. Каждая аномалия фиксируется и анализируется мгновенно.</p>
+        <span class="service-card__tag">Мониторинг</span>
+      </div>
+      <div class="service-card" data-delay="200">
+        <div class="service-card__icon">🔐</div>
+        <h3>Защита данных</h3>
+        <p>Шифрование, DLP-системы и политики доступа. Персональные данные ваших клиентов в безопасности.</p>
+        <span class="service-card__tag">Compliance</span>
+      </div>
+      <div class="service-card" data-delay="300">
+        <div class="service-card__icon">☁</div>
+        <h3>Безопасность облака</h3>
+        <p>Настройка IAM, мониторинг конфигураций AWS/Azure/GCP и защита от атак на API.</p>
+        <span class="service-card__tag">Cloud</span>
+      </div>
+      <div class="service-card" data-delay="400">
+        <div class="service-card__icon">📧</div>
+        <h3>Антифишинг</h3>
+        <p>Фильтрация почты, обучение сотрудников и симуляции фишинговых атак для тренировки команды.</p>
+        <span class="service-card__tag">Awareness</span>
+      </div>
+      <div class="service-card" data-delay="500">
+        <div class="service-card__icon">⚡</div>
+        <h3>Incident Response</h3>
+        <p>Если атака уже случилась — мы сдерживаем ущерб, восстанавливаем системы и находим источник.</p>
+        <span class="service-card__tag">Реагирование</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- THREAT SECTION -->
+  <section class="threats" id="threats">
+    <div class="threats__content">
+      <span class="eyebrow">// актуальные угрозы</span>
+      <h2>Каждые <span class="accent">39 секунд</span><br />происходит кибератака</h2>
+      <p>Атаки становятся умнее и дешевле. Инструменты для взлома теперь доступны любому — защита должна быть на шаг впереди.</p>
+      <ul class="threats__list">
+        <li><span class="check">✓</span> Программы-вымогатели (Ransomware)</li>
+        <li><span class="check">✓</span> Атаки на цепочки поставок</li>
+        <li><span class="check">✓</span> Социальная инженерия и фишинг</li>
+        <li><span class="check">✓</span> Уязвимости нулевого дня</li>
+        <li><span class="check">✓</span> DDoS и атаки на доступность</li>
+      </ul>
+      <a href="#contact" class="btn btn--glow">Проверить защиту сейчас</a>
+    </div>
+    <div class="threats__visual">
+      <div class="threat-globe">
+        <svg class="globe-svg" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="150" cy="150" r="120" fill="none" stroke="rgba(0,255,136,0.15)" stroke-width="1"/>
+          <circle cx="150" cy="150" r="85" fill="none" stroke="rgba(0,255,136,0.1)" stroke-width="1"/>
+          <circle cx="150" cy="150" r="50" fill="none" stroke="rgba(0,255,136,0.2)" stroke-width="1"/>
+          <ellipse cx="150" cy="150" rx="120" ry="45" fill="none" stroke="rgba(0,255,136,0.1)" stroke-width="1"/>
+          <ellipse cx="150" cy="150" rx="120" ry="80" fill="none" stroke="rgba(0,255,136,0.08)" stroke-width="1"/>
+          <line x1="30" y1="150" x2="270" y2="150" stroke="rgba(0,255,136,0.1)" stroke-width="1"/>
+          <line x1="150" y1="30" x2="150" y2="270" stroke="rgba(0,255,136,0.1)" stroke-width="1"/>
+        </svg>
+        <div class="attack-dots" id="attack-dots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="process">
+    <div class="section-header">
+      <span class="eyebrow">// как мы работаем</span>
+      <h2>От уязвимости<br /><em>к защите за 72 часа</em></h2>
+    </div>
+    <div class="process__steps">
+      <div class="process__step">
+        <div class="process__step-num">01</div>
+        <h3>Аудит инфраструктуры</h3>
+        <p>Сканируем все точки входа, анализируем конфигурации и составляем карту уязвимостей.</p>
+      </div>
+      <div class="process__connector"></div>
+      <div class="process__step">
+        <div class="process__step-num">02</div>
+        <h3>Приоритизация рисков</h3>
+        <p>Ранжируем угрозы по критичности и вероятности. Сначала закрываем самые опасные дыры.</p>
+      </div>
+      <div class="process__connector"></div>
+      <div class="process__step">
+        <div class="process__step-num">03</div>
+        <h3>Внедрение защиты</h3>
+        <p>Устанавливаем инструменты, настраиваем политики и обучаем вашу команду.</p>
+      </div>
+      <div class="process__connector"></div>
+      <div class="process__step">
+        <div class="process__step-num">04</div>
+        <h3>Мониторинг & отчёты</h3>
+        <p>Ежемесячные отчёты с метриками безопасности и рекомендациями по улучшению.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="pricing" id="pricing">
+    <div class="section-header">
+      <span class="eyebrow">// тарифы</span>
+      <h2>Прозрачное<br /><em>ценообразование</em></h2>
+      <p>Без скрытых платежей. Выбирайте уровень защиты под свои задачи.</p>
+    </div>
+    <div class="pricing__grid">
+      <div class="pricing-card">
+        <div class="pricing-card__header">
+          <span class="pricing-card__tier">Starter</span>
+          <div class="pricing-card__price"><span>₽49 900</span>/мес</div>
+        </div>
+        <ul class="pricing-card__features">
+          <li>Аудит раз в квартал</li>
+          <li>Антивирусная защита</li>
+          <li>Email-фильтрация</li>
+          <li>Базовый мониторинг</li>
+          <li class="disabled">SOC 24/7</li>
+          <li class="disabled">Incident Response</li>
+        </ul>
+        <a href="#contact" class="btn btn--ghost">Начать</a>
+      </div>
+      <div class="pricing-card pricing-card--featured">
+        <div class="pricing-card__badge">Популярный</div>
+        <div class="pricing-card__header">
+          <span class="pricing-card__tier">Business</span>
+          <div class="pricing-card__price"><span>₽149 900</span>/мес</div>
+        </div>
+        <ul class="pricing-card__features">
+          <li>Аудит ежемесячно</li>
+          <li>Антивирусная защита</li>
+          <li>Email-фильтрация</li>
+          <li>Расширенный мониторинг</li>
+          <li>SOC 24/7</li>
+          <li class="disabled">Incident Response</li>
+        </ul>
+        <a href="#contact" class="btn btn--glow">Выбрать</a>
+      </div>
+      <div class="pricing-card">
+        <div class="pricing-card__header">
+          <span class="pricing-card__tier">Enterprise</span>
+          <div class="pricing-card__price"><span>По запросу</span></div>
+        </div>
+        <ul class="pricing-card__features">
+          <li>Непрерывный аудит</li>
+          <li>Антивирусная защита</li>
+          <li>Email-фильтрация</li>
+          <li>Полный мониторинг</li>
+          <li>SOC 24/7</li>
+          <li>Incident Response</li>
+        </ul>
+        <a href="#contact" class="btn btn--ghost">Обсудить</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" id="contact">
+    <div class="cta__inner">
+      <span class="eyebrow">// бесплатная консультация</span>
+      <h2>Узнайте, насколько<br /><em>уязвим ваш бизнес</em></h2>
+      <p>Оставьте контакты — наш эксперт проведёт бесплатный экспресс-аудит и расскажет о зонах риска.</p>
+      <form class="cta__form" id="cta-form">
+        <div class="cta__form-row">
+          <input type="text" placeholder="Ваше имя" required />
+          <input type="email" placeholder="Email" required />
+          <input type="tel" placeholder="Телефон" />
+        </div>
+        <button type="submit" class="btn btn--glow btn--wide">
+          Получить бесплатный аудит
+        </button>
+        <p class="cta__note">Отвечаем в течение 2 часов в рабочее время</p>
+      </form>
+      <div class="cta__success" id="cta-success" style="display:none">
+        <div class="cta__success-icon">✓</div>
+        <h3>Заявка принята!</h3>
+        <p>Наш эксперт свяжется с вами в ближайшее время.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <span class="nav__logo-icon">◈</span>
+        <span class="footer__name">ShieldCore</span>
+        <p>Комплексная кибербезопасность для бизнеса</p>
+      </div>
+      <div class="footer__links">
+        <div>
+          <strong>Компания</strong>
+          <a href="#">О нас</a>
+          <a href="#">Кейсы</a>
+          <a href="#">Блог</a>
+          <a href="#">Карьера</a>
+        </div>
+        <div>
+          <strong>Услуги</strong>
+          <a href="#">Пентест</a>
+          <a href="#">SOC</a>
+          <a href="#">Облако</a>
+          <a href="#">Обучение</a>
+        </div>
+        <div>
+          <strong>Контакты</strong>
+          <a href="#">hello@shieldcore.ru</a>
+          <a href="#">+7 (495) 000-00-00</a>
+          <a href="#">Москва, ул. Ленина 1</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2025 ShieldCore. Все права защищены.</span>
+      <span>Политика конфиденциальности · Оферта</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
